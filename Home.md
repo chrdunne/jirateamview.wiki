@@ -6,3 +6,12 @@ This challenge gave me the opportunity to build a standalone web app that could 
 
 ## **Phase 1 - Build MVP App**
 This app will return a table of JIRA Service Desk issues that are returned by a JQL search in the JIRA REST API. We will firstly build the Node.js backend, following TDD style development and using the Jasmine test-runner.
+
+## **Phase 2 - Build Angular Frontend to Display Issues Table **
+The Node.js app will return JSON data. An Angular MVC app will display this as a table.
+
+## **Phase 3 - Add Master-Details View **
+Allow user to click on issue and see more detail
+
+## **Phase 4 - Add User Configuration **
+Allow users to register and customize certain aspects.
